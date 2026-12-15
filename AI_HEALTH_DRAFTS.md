@@ -4,7 +4,7 @@
 
 現在の詳細マニュアル: [BLOG_EDITOR_GUIDE.md](BLOG_EDITOR_GUIDE.md)
 
-管理ページ: https://marumarukamekame.github.io/marugameseiko/admin/
+管理ページ: https://marumarukamekame.github.io/iza-yokohama/admin/
 
 - 原稿作成：毎週水曜09:35（JST） ChatGPT定期実行
 - 内容確認・承認：GitHub PRの「Merge pull request」

@@ -24,7 +24,7 @@
 - トップ画像：従来の `image`, `imageAlt`, `imageFilename`, `imageStatus`。
 - 本文画像：`images` 配列を1〜2件。各要素は `src`, `alt`, `caption`, `afterSection` を含む。
 - `afterSection` は `background`、`dailyPoints`、`actions`、`summary` のいずれか。相異なる箇所に分ける。
-- 参照画像は `/marugameseiko/assets/images/blog/` 配下に実在し、記事JSONと同じ未承認ブランチに保存する。
+- 参照画像は `/iza-yokohama/assets/images/blog/` 配下に実在し、記事JSONと同じ未承認ブランチに保存する。
 - 原稿、画像、確認した出典URLと確認日がすべて揃うまで `imageStatus` を `ready` にしない。
 - 原稿・画像は承認待ちPRにのみ格納。**自動マージや自動公開は禁止**。管理画面でプレビュー・出典・本文確認後に人が公開日を決める。
 

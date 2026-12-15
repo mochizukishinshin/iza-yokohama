@@ -4,14 +4,14 @@ import path from 'node:path';
 const root=path.resolve(import.meta.dirname,'..');
 const dir=path.join(root,'content/blog/posts');
 const files=(await readdir(dir)).filter(n=>n.endsWith('.json'));
-const prefix='/marugameseiko/assets/images/blog/';
+const prefix='/iza-yokohama/assets/images/blog/';
 const names=new Set(['background','dailyPoints','actions','summary']);
 const validateUrl=(u)=>typeof u==='string'&&
- /^\/marugameseiko\/assets\/images\/blog\/[a-z0-9-]+\.(?:webp|png|jpe?g|avif|svg)$/.test(u);
+ /^\/iza-yokohama\/assets\/images\/blog\/[a-z0-9-]+\.(?:webp|png|jpe?g|avif|svg)$/.test(u);
 let count=0,assets=0;
 async function requireRealAsset(url,context){
  if(!validateUrl(url))throw Error(context+': invalid asset path');
- const full=path.join(root,url.replace(/^\/marugameseiko\//,''));
+ const full=path.join(root,url.replace(/^\/iza-yokohama\//,''));
  const file=await stat(full);
  if(!file.isFile()||file.size<200)throw Error(context+': empty or missing image');
  assets++;

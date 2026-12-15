@@ -31,11 +31,11 @@ if [[ -z "${LOGIN}" ]]; then
   echo "GitHub認証を確認できませんでした。gh auth login を実行してください。"
   exit 1
 fi
-if ! gh api /repos/mochizukishinshin/marugameseiko --jq .full_name >/dev/null 2>&1; then
+if ! gh api /repos/mochizukishinshin/iza-yokohama --jq .full_name >/dev/null 2>&1; then
   echo "対象リポジトリの読み取り権限を確認できません。"
   exit 1
 fi
-CAN_PUSH="$(gh api /repos/mochizukishinshin/marugameseiko --jq '.permissions.push' 2>/dev/null || echo false)"
+CAN_PUSH="$(gh api /repos/mochizukishinshin/iza-yokohama --jq '.permissions.push' 2>/dev/null || echo false)"
 if [[ "$CAN_PUSH" != "true" ]]; then
   echo "現在のGitHubアカウント (${LOGIN}) は閲覧のみで、記事の承認・予約に必要な書き込み権限がありません。"
   echo "リポジトリ所有者 mochizukishinshin に、Settings → Collaborators → Add people から ${LOGIN} を招待してもらい、招待を承諾してください。"
@@ -46,7 +46,7 @@ fi
 # Never overwrite the administrator's uncommitted changes, and never force-reset.
 if command -v git >/dev/null 2>&1 && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   REMOTE="$(git remote get-url origin 2>/dev/null || true)"
-  if [[ "$REMOTE" == *mochizukishinshin/marugameseiko* ]]; then
+  if [[ "$REMOTE" == *mochizukishinshin/iza-yokohama* ]]; then
     if [[ -z "$(git status --porcelain --untracked-files=no 2>/dev/null)" ]]; then
       if git pull --ff-only --quiet; then
         echo "管理プログラムを最新版に更新しました。"

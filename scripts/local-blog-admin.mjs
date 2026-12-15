@@ -5,7 +5,7 @@ import{randomBytes}from'node:crypto';
 import{dirname,join,resolve,extname}from'node:path';
 import{fileURLToPath}from'node:url';
 import{validDate,proposedDays}from'./bulk-calendar.mjs';
-const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),repo='mochizukishinshin/marugameseiko',port=4187,csrf=randomBytes(32).toString('hex');
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),repo='mochizukishinshin/iza-yokohama',port=4187,csrf=randomBytes(32).toString('hex');
 function gh(endpoint,method='GET',data){
  try{const args=['api','--method',method,endpoint,'-H','Accept: application/vnd.github+json'];if(data!==undefined)args.push('--input','-');return JSON.parse(execFileSync('gh',args,{encoding:'utf8',input:data===undefined?undefined:JSON.stringify(data),timeout:60000,maxBuffer:12000000,stdio:['pipe','pipe','pipe']}))}
  catch(e){throw Error('GitHub認証または通信に失敗しました。gh auth loginを確認してください。 '+String(e.stderr||e.message).slice(0,120))}
@@ -34,18 +34,18 @@ function verify(p,branch){
  for(const k of ['theme','background','dailyPoints','actions','cautions','summary'])if((p.sections?.[k]||'').length<20)throw Error(k+'の本文が不足しています');
  if(!p.sources?.length||p.sources.some(s=>!s.title||!/^https:\/\//.test(s.url)||! /^\d{4}-\d{2}-\d{2}$/.test(s.checkedAt||'')))throw Error('出典と確認日が不足しています');
  if(['必ず治る','絶対に改善する','薬は必要ない','病院へ行く必要はない'].some(s=>JSON.stringify(p).includes(s)))throw Error('医療表現を確認してください');
- if(p.imageStatus!=='ready'||!p.image.startsWith('/marugameseiko/assets/')||p.image.split('/').pop()!==p.imageFilename)throw Error('記事画像が未設定です');
+ if(p.imageStatus!=='ready'||!p.image.startsWith('/iza-yokohama/assets/')||p.image.split('/').pop()!==p.imageFilename)throw Error('記事画像が未設定です');
  if(!Array.isArray(p.images)||p.images.length<1||p.images.length>2)throw Error('本文の挿絵が1〜2枚必要です（表紙と合わせて2〜3枚）');
  const placements=new Set();
  const allImages=[p.image];
  for(const item of p.images){
-  if(!item||typeof item.src!=='string'||!/^\/marugameseiko\/assets\/images\/blog\/[a-z0-9-]+\.(?:png|jpe?g|webp|avif|svg)$/.test(item.src)||
+  if(!item||typeof item.src!=='string'||!/^\/iza-yokohama\/assets\/images\/blog\/[a-z0-9-]+\.(?:png|jpe?g|webp|avif|svg)$/.test(item.src)||
      typeof item.alt!=='string'||!item.alt.trim()||!['background','dailyPoints','actions','summary'].includes(item.afterSection)||
      placements.has(item.afterSection)||allImages.includes(item.src))throw Error('挿絵の配置・説明・ファイル名が不正です');
   placements.add(item.afterSection);allImages.push(item.src);
  }
  for(const image of allImages){
-   const target=image.replace(/^\/marugameseiko\//,'');
+   const target=image.replace(/^\/iza-yokohama\//,'');
    try{const x=gh(base+'/contents/'+target+'?ref='+encodeURIComponent(branch));if(x.type!=='file'||x.size>3000000)throw Error('画像の形式または容量が不正です')}
    catch(e){if(!String(e.message||e).includes('404'))throw e;const x=gh(base+'/contents/'+target+'?ref=main');if(x.type!=='file')throw Error('画像が存在しません')}
  }
@@ -62,7 +62,7 @@ async function approve(q){
  if(current.approved.some(p=>p.scheduledAt===q.scheduledAt))throw Error('予約日時が重複しています');
  const reviewer=gh('/user').login;if(!reviewer)throw Error('承認者を確認できません');
  for(const src of [v.post.image,...v.post.images.map(i=>i.src)]){
-  const imagePath=src.replace(/^\/marugameseiko\//,'');
+  const imagePath=src.replace(/^\/iza-yokohama\//,'');
   const original=gh(base+'/contents/'+imagePath+'?ref='+encodeURIComponent(q.branch));
   if(original.type!=='file'||original.encoding!=='base64'||original.size>3000000)throw Error('画像ファイルが不正です: '+imagePath);
   let present;
@@ -127,8 +127,8 @@ async function approveBatch(q){
    verify(post,branch);
    const assets=[post.image,...post.images.map(x=>x.src)];
    for(const src of assets){
-    if(!/^\/marugameseiko\/assets\/images\/blog\/[a-z0-9-]+\.(?:webp|png|jpe?g|avif)$/.test(src))throw Error('写真画像が揃っていません（SVG不可）: '+post.title);
-    const assetPath=src.slice('/marugameseiko/'.length);
+    if(!/^\/iza-yokohama\/assets\/images\/blog\/[a-z0-9-]+\.(?:webp|png|jpe?g|avif)$/.test(src))throw Error('写真画像が揃っていません（SVG不可）: '+post.title);
+    const assetPath=src.slice('/iza-yokohama/'.length);
     const blob=branchFiles.files.get(assetPath);
     if(!blob||blob.size<200||blob.size>3000000)throw Error('画像ファイルが不足しています: '+assetPath);
     const existingImage=mainFiles.files.get(assetPath);

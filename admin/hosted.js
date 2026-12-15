@@ -2,8 +2,8 @@
 // Review and scheduling remain authenticated on the administrator's Mac.
 (() => {
   if (['localhost','127.0.0.1'].includes(location.hostname)) return;
-  const base='https://api.github.com/repos/mochizukishinshin/marugameseiko';
-  const repo='https://raw.githubusercontent.com/mochizukishinshin/marugameseiko/';
+  const base='https://api.github.com/repos/mochizukishinshin/iza-yokohama';
+  const repo='https://raw.githubusercontent.com/mochizukishinshin/iza-yokohama/';
   const status=document.getElementById('hosted-status');
   const root=document.getElementById('hosted-drafts');
   const btn=document.getElementById('hosted-refresh');
@@ -14,7 +14,7 @@
     if(!r.ok)throw Error('GitHubとの通信に失敗しました（'+r.status+'）');
     return r.json();
   };
-  const validSrc=s=>typeof s==='string'&&/^\/marugameseiko\/assets\/images\/blog\/[a-z0-9-]+\.(?:png|webp|jpe?g|avif|svg)$/.test(s);
+  const validSrc=s=>typeof s==='string'&&/^\/iza-yokohama\/assets\/images\/blog\/[a-z0-9-]+\.(?:png|webp|jpe?g|avif|svg)$/.test(s);
   const pic=(src,alt,caption,branch)=>{
     if(!validSrc(src))return node('p','画像は未設定です','warn');
     const figure=node('figure');figure.style.cssText='margin:16px 0';
@@ -57,7 +57,7 @@
         const files=await request(base+'/pulls/'+pr.number+'/files?per_page=100');
         const jsons=files.filter(f=>f.status==='added'&&/^content\/blog\/posts\/[a-z0-9-]+\.json$/.test(f.filename));
         for(const file of jsons){
-          const raw='https://raw.githubusercontent.com/mochizukishinshin/marugameseiko/'+pr.head.ref+'/'+file.filename;
+          const raw='https://raw.githubusercontent.com/mochizukishinshin/iza-yokohama/'+pr.head.ref+'/'+file.filename;
           try{const r=await fetch(raw);if(!r.ok)continue;const p=await r.json();if(p.status==='draft')posts.push({post:p,branch:pr.head.ref,prurl:pr.html_url})}catch{}
         }
       }

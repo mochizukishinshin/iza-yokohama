@@ -8,7 +8,7 @@
 - この記事本文はAIが作成しても、**PRマージまでは公開しない**。参考資料・医療表現の確認は人間が行う。
 
 ## 管理ページ
-https://marumarukamekame.github.io/marugameseiko/admin/
+https://marumarukamekame.github.io/iza-yokohama/admin/
 
 ## 原稿の準備
 記事ファイルを `content/blog/posts/<slug>.json` として新しいPRブランチに保存する。JSONには `slug, status:"draft", title, description, category, image, imageFilename, imageAlt, imageStatus:"ready", introduction, sections(theme/background/dailyPoints/actions/cautions/summary), sources:[{title,url,checkedAt}], scheduledAt:"YYYY-MM-DDTHH:mm:ss+09:00"` を含める。画像は実在するリポジトリの画像を流用可能だが、記事テーマと合致するものを用いる。公開候補は次週の月曜から日曜、各日08:00 JSTとする。

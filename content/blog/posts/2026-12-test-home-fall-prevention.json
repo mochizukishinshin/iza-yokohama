@@ -6,7 +6,7 @@
   "publishedAt": null,
   "updatedAt": null,
   "category": "高齢者の健康",
-  "image": "/marugameseiko/assets/images/blog/2026-12-test-home-fall-prevention-cover.webp",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-test-home-fall-prevention-cover.webp",
   "imageAlt": "明るい日本の住宅で高齢女性と家族が床の状態を確認する様子（AI生成イメージ）",
   "imageStatus": "ready",
   "imageFilename": "2026-12-test-home-fall-prevention-cover.webp",
@@ -34,13 +34,13 @@
   "aiGeneratedAt": "2026-12-11",
   "images": [
     {
-      "src": "/marugameseiko/assets/images/blog/2026-12-test-home-fall-prevention-floor.webp",
+      "src": "/iza-yokohama/assets/images/blog/2026-12-test-home-fall-prevention-floor.webp",
       "alt": "家族と一緒に床の通路にある荷物を片付け、転倒しにくい動線を整える様子（AI生成イメージ）",
       "caption": "通路に出た荷物を片づけ、電気コードも壁際に整理しましょう（イメージ画像）。",
       "afterSection": "dailyPoints"
     },
     {
-      "src": "/marugameseiko/assets/images/blog/2026-12-test-home-fall-prevention-night.webp",
+      "src": "/iza-yokohama/assets/images/blog/2026-12-test-home-fall-prevention-night.webp",
       "alt": "足元灯が照らす廊下で高齢女性が手すりを利用し、家族が見守る様子（AI生成イメージ）",
       "caption": "夜間の移動では、足元の明るさや手すりの位置も確認しましょう（イメージ画像）。",
       "afterSection": "actions"

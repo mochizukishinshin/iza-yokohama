@@ -6,10 +6,10 @@
   "publishedAt": null,
   "updatedAt": null,
   "category": "高齢者の健康",
-  "image": "/marugameseiko/assets/images/blog/2026-12-test-safe-winter-bath.svg",
-  "imageAlt": "冬の入浴前に脱衣所を暖め、湯温を確認する安全な浴室のイラスト",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-test-safe-winter-bath-cover.webp",
+  "imageAlt": "家族に見守られながら手すりを利用して浴室に入る高齢女性のイメージ",
   "imageStatus": "awaiting-file",
-  "imageFilename": "2026-12-test-safe-winter-bath.svg",
+  "imageFilename": "2026-12-test-safe-winter-bath-cover.webp",
   "introduction": "寒い日のお風呂は、ほっとできる時間です。一方で、冬は高齢者を中心に入浴中の事故への注意が必要な季節でもあります。『自分は元気だから大丈夫』と決めつけず、お湯に入る前の準備を家族と一緒に考えてみましょう。",
   "sections": {
     "theme": "冬の入浴では、寒い脱衣所や浴室と温かい湯船の温度差、熱いお湯に長くつかること、立ち上がるときのふらつきなどに注意が必要です。消費者庁は、持病がない人や前触れのない場合でも入浴中の事故が起こり得るとして、高齢者本人だけでなく周囲の見守りも重要だとしています。『お風呂の事故は特別な人だけに起こる』と思わず、家庭の環境を整えることが大切です。",
@@ -34,7 +34,15 @@
   "relatedActivities": [],
   "relatedPosts": [],
   "scheduledAt": null,
-  "editorialNote": "標準テンプレートでは表紙1＋本文挿絵1〜2枚が必要。現時点では画像未完成のため承認不可。内容・出典・画像を確認してから承認してください。",
+  "editorialNote": "写真風の表紙1枚・本文挿絵1枚を登録済み。GitHub上の実ファイルとバイナリ照合済み。記事プレビューの表示確認後に承認を検討してください。",
   "evidenceNotes": "消費者庁の具体的な推奨（脱衣所暖房・41℃以下・10分目安・立ち上がり・飲酒等・声掛け）に基づく。すべての事故原因を温度差と断定しない。",
-  "aiGeneratedAt": "2026-12-11"
+  "aiGeneratedAt": "2026-12-11",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2026-12-test-safe-winter-bath-daily.webp",
+      "alt": "浴室で椅子に座り、手すりに手を添えながら家族と話す高齢女性",
+      "caption": "イメージ画像：入浴前に安全な環境を整え、家族と声を掛け合いましょう。",
+      "afterSection": "dailyPoints"
+    }
+  ]
 }

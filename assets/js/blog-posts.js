@@ -43,6 +43,17 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
   {
+    "category": "高齢者の健康",
+    "date": "2026.12.20",
+    "dateISO": "2026-12-20",
+    "title": "家の中の転倒を防ぐために。まずは床と明かりを見直そう",
+    "summary": "自宅でのつまずきや転倒を減らすために、床の物、コード、滑りやすい場所、段差、照明などを確認する方法を紹介します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-test-home-fall-prevention-cover.webp",
+    "imageAlt": "明るい日本の住宅で高齢女性と家族が床の状態を確認する様子（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-test-home-fall-prevention.html"
+  },
+  {
     "category": "運動",
     "date": "2026.08.14",
     "dateISO": "2026-08-14",

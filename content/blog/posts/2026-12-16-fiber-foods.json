@@ -6,10 +6,10 @@
   "publishedAt": null,
   "updatedAt": null,
   "category": "栄養・食生活",
-  "image": "/marugameseiko/assets/images/blog/2026-12-16-fiber-foods.svg",
-  "imageAlt": "豆類や野菜、穀類の載った食卓を描いたオリジナルイラスト",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-16-fiber-foods-cover.webp",
+  "imageAlt": "台所で野菜を切る女性と家族のイメージ",
   "imageStatus": "awaiting-file",
-  "imageFilename": "2026-12-16-fiber-foods.svg",
+  "imageFilename": "2026-12-16-fiber-foods-cover.webp",
   "introduction": "「食物繊維をとりましょう」と聞いても、どんな食品を選べばよいか迷うことはありませんか。特定の食品だけを食べるより、普段の食卓に少しずつ選択肢を増やす方が続けやすい場合があります。",
   "sections": {
     "theme": "厚生労働省のe-ヘルスネットでは、食物繊維の多い食品として、押し麦、そば、さつまいも、納豆、ごぼう、ブロッコリー、きのこ類、果物などが紹介されています。一つの食品に頼らず組み合わせることができます。",
@@ -29,7 +29,7 @@
   "relatedActivities": [],
   "relatedPosts": [],
   "scheduledAt": null,
-  "editorialNote": "表紙・本文挿絵の高品質画像2〜3枚が未登録。単純図形SVGは採用せず、画像生成機能による品質確認済み画像が揃うまで承認禁止。",
+  "editorialNote": "写真風の表紙を登録済み。本文挿絵1〜2枚および記事プレビューの検証が未完了のため承認不可。",
   "evidenceNotes": "記載した公的な一次情報を確認。医療効果の保証や原因の一律断定を避けた。",
   "aiGeneratedAt": "2026-12-11"
 }

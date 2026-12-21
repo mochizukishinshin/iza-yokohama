@@ -44,6 +44,17 @@ window.BLOG_CATEGORIES = [
 window.BLOG_POSTS = [
   {
     "category": "高齢者の健康",
+    "date": "2026.12.22",
+    "dateISO": "2026-12-22",
+    "title": "冬のお風呂、入る前に確認したい安全ポイント",
+    "summary": "寒い季節の入浴で起こり得る事故を減らすために、脱衣所の暖房、湯温、入浴時間、家族との声かけを確認します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-test-safe-winter-bath-cover.webp",
+    "imageAlt": "家族に見守られながら手すりを利用して浴室に入る高齢女性のイメージ（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-test-safe-winter-bath.html"
+  },
+  {
+    "category": "高齢者の健康",
     "date": "2026.12.20",
     "dateISO": "2026-12-20",
     "title": "家の中の転倒を防ぐために。まずは床と明かりを見直そう",

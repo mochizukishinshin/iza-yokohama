@@ -7,8 +7,8 @@
   "updatedAt": null,
   "category": "高齢者の健康",
   "image": "/iza-yokohama/assets/images/blog/2026-12-test-safe-winter-bath-cover.webp",
-  "imageAlt": "家族に見守られながら手すりを利用して浴室に入る高齢女性のイメージ",
-  "imageStatus": "awaiting-file",
+  "imageAlt": "家族に見守られながら手すりを利用して浴室に入る高齢女性のイメージ（AI生成イメージ）",
+  "imageStatus": "ready",
   "imageFilename": "2026-12-test-safe-winter-bath-cover.webp",
   "introduction": "寒い日のお風呂は、ほっとできる時間です。一方で、冬は高齢者を中心に入浴中の事故への注意が必要な季節でもあります。『自分は元気だから大丈夫』と決めつけず、お湯に入る前の準備を家族と一緒に考えてみましょう。",
   "sections": {
@@ -23,18 +23,18 @@
     {
       "title": "消費者庁「冬季に多発する高齢者の入浴中の事故に御注意ください！」",
       "url": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_013",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-22"
     },
     {
       "title": "消費者庁「高齢者の事故を防ぐために」",
       "url": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_055/index.html",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-22"
     }
   ],
   "relatedActivities": [],
   "relatedPosts": [],
   "scheduledAt": null,
-  "editorialNote": "写真風の表紙1枚・本文挿絵1枚を登録済み。GitHub上の実ファイルとバイナリ照合済み。記事プレビューの表示確認後に承認を検討してください。",
+  "editorialNote": "2026-12-22 ChatGPTによる原稿・消費者庁の出典・画像2枚の実ファイル、SHA・視認性、本文プレビューと生成テストを確認。公開前の管理画面にて表紙表示も再検査する。",
   "evidenceNotes": "消費者庁の具体的な推奨（脱衣所暖房・41℃以下・10分目安・立ち上がり・飲酒等・声掛け）に基づく。すべての事故原因を温度差と断定しない。",
   "aiGeneratedAt": "2026-12-11",
   "images": [

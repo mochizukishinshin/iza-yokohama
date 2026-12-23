@@ -1,6 +1,10 @@
 {
-  "requestedFor": "2026-12-22",
-  "requestedAt": "2026-12-21T23:03:49.003Z",
-  "slug": "2026-12-test-safe-winter-bath",
-  "reason": "Scheduled publishing workflow not started after 08:00 JST"
+  "requestedFor": "2026-12-24",
+  "requestedAt": "2026-12-23T22:03:11.126Z",
+  "slug": "2026-12-14-sitting-breaks",
+  "slugs": [
+    "2026-12-14-sitting-breaks",
+    "2026-12-16-fiber-foods"
+  ],
+  "reason": "Scheduled publishing not started after 07:00 JST"
 }

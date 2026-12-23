@@ -1,7 +1,7 @@
 name: Scheduled health blog publishing
 on:
   schedule:
-    - cron: '0 23 * * *' # Every day 08:00 JST (23:00 UTC previous day); execution may be delayed
+    - cron: '0 22 * * *' # Every day 07:00 JST (22:00 UTC previous day); execution may be delayed
   workflow_dispatch:
   # A due-only recovery request from the approved publishing automation.
   push:

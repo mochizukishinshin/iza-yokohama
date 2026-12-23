@@ -52,7 +52,7 @@ function verify(p,branch){
 }
 async function approve(q){
  if(!q||!/^[a-z0-9-]+$/.test(q.slug||'')||!/^health-blog-draft\/[a-z0-9-]+$/.test(q.branch||'')||!/^[a-f0-9]{40}$/.test(q.sha||''))throw Error('記事IDまたは承認対象が不正です');
- if(!/^\d{4}-\d{2}-\d{2}T08:00:00\+09:00$/.test(q.scheduledAt||'')||Date.parse(q.scheduledAt)<Date.now()+60000)throw Error('未来の日本時間8:00を選択してください');
+ if(!/^\d{4}-\d{2}-\d{2}T07:00:00\+09:00$/.test(q.scheduledAt||'')||Date.parse(q.scheduledAt)<Date.now()+60000)throw Error('未来の日本時間7:00を選択してください');
  if(!gh(base+'/pulls?state=open&per_page=100').some(p=>p.head.ref===q.branch))throw Error('原稿ブランチが見つかりません');
  const path='content/blog/posts/'+q.slug+'.json',v=readPost(path,q.branch);
  if(v.sha!==q.sha||v.post.slug!==q.slug)throw Error('原稿が更新されました。一覧を再取得してください');
@@ -147,7 +147,7 @@ async function approveBatch(q){
   for(let i=0;i<accepted.length;i++){
    const {path,post}=accepted[i];
    const updated={...post,status:'approved',reviewedBy:reviewer,reviewedAt:jst(),
-     scheduledAt:dates[i]+'T08:00:00+09:00'};
+     scheduledAt:dates[i]+'T07:00:00+09:00'};
    const blob=gh(base+'/git/blobs','POST',{content:Buffer.from(JSON.stringify(updated,null,2)+'\n').toString('base64'),encoding:'base64'});
    treeEntries.push({path,mode:'100644',type:'blob',sha:blob.sha});
   }
@@ -157,7 +157,7 @@ async function approveBatch(q){
   const t=gh(base+'/git/trees','POST',{base_tree:mainFiles.treeSha,tree:treeEntries});
   const c=gh(base+'/git/commits','POST',{message:'Approve '+accepted.length+' reviewed health articles for daily release',tree:t.sha,parents:[mainSha]});
   gh(base+'/git/refs/heads/main','PATCH',{sha:c.sha,force:false});
-  return {ok:true,commit:c.sha,scheduled:accepted.map((x,i)=>({slug:x.post.slug,title:x.post.title,date:dates[i],scheduledAt:dates[i]+'T08:00:00+09:00'}))};
+  return {ok:true,commit:c.sha,scheduled:accepted.map((x,i)=>({slug:x.post.slug,title:x.post.title,date:dates[i],scheduledAt:dates[i]+'T07:00:00+09:00'}))};
  }finally{bulkApprovalBusy=false}
 }
 

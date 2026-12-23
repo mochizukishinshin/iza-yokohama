@@ -22,13 +22,13 @@ details.append(list);a.append(details);
 
 const imageComplete=p.imageStatus==='ready'&&Array.isArray(p.images)&&p.images.length>=1&&p.images.length<=2;
 if(!imageComplete)a.append(el('p','表紙と本文の挿絵が揃うまで承認できません（合計2〜3枚）。','warn'));
-const label=el('label','予約する公開日（日本時間・朝8:00）','field'),date=el('input');date.type='date';date.min=new Date(Date.now()+86400000).toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});label.append(date);a.append(label);
+const label=el('label','予約する公開日（日本時間・朝7:00）','field'),date=el('input');date.type='date';date.min=new Date(Date.now()+86400000).toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});label.append(date);a.append(label);
 const btn=el('button','この内容で承認・予約する');btn.disabled=!imageComplete;const msg=el('span');const row=el('div',undefined,'row');row.append(btn,msg);a.append(row);
 btn.onclick=async()=>{
 if(!date.value){msg.textContent='公開日を選んでください';return}
-if(!confirm(p.title+'\n公開日：'+date.value+' 8:00（日本時間）\n記事本文・出典・画像を確認し、承認しますか？'))return;
+if(!confirm(p.title+'\n公開日：'+date.value+' 7:00（日本時間）\n記事本文・出典・画像を確認し、承認しますか？'))return;
 btn.disabled=true;msg.textContent='登録中…';
-try{const r=await fetch('/api/approve',{method:'POST',headers:{'content-type':'application/json','x-csrf-token':csrf},body:JSON.stringify({slug:p.slug,branch:p.branch,sha:p.sha,scheduledAt:date.value+'T08:00:00+09:00'})});const data=await r.json();if(!r.ok||!data.ok)throw Error(data.error||'承認処理に失敗しました');show('承認し、予約済みに登録しました');await refresh()}
+try{const r=await fetch('/api/approve',{method:'POST',headers:{'content-type':'application/json','x-csrf-token':csrf},body:JSON.stringify({slug:p.slug,branch:p.branch,sha:p.sha,scheduledAt:date.value+'T07:00:00+09:00'})});const data=await r.json();if(!r.ok||!data.ok)throw Error(data.error||'承認処理に失敗しました');show('承認し、予約済みに登録しました');await refresh()}
 catch(e){msg.textContent=e.message;btn.disabled=!imageComplete}
 };return a
 }
@@ -93,7 +93,7 @@ function renderBulk(data){
     occupied.add(d);days.push({p,date:d});d=plusDay(d);
    }
    expectedDates=days.map(x=>x.date);
-   plan.replaceChildren(...days.map(x=>el('li',x.date+'　朝8:00 ─ '+x.p.title)));
+   plan.replaceChildren(...days.map(x=>el('li',x.date+'　朝7:00 ─ '+x.p.title)));
    note.textContent=selected.length+'本を1日1本で予約します。予約済みの日付があれば空いている次の日を使います。';
    btn.disabled=selected.length===0||days.length!==selected.length;
   };
@@ -103,7 +103,7 @@ function renderBulk(data){
   btn.addEventListener('click',async()=>{
    const selected=choose();if(!selected.length||btn.disabled)return;
    const items=[...plan.children].map(x=>x.textContent).join('\n');
-   if(!confirm('次の'+selected.length+'本を一括承認し、毎朝8:00に順番に予約します。\n\n'+items+'\n\n本文・出典・画像を確認しましたか？'))return;
+   if(!confirm('次の'+selected.length+'本を一括承認し、毎朝7:00に順番に予約します。\n\n'+items+'\n\n本文・出典・画像を確認しましたか？'))return;
    btn.disabled=true;selectAll.disabled=true;note.textContent='GitHubに一括登録中です。画面を閉じずにご確認ください…';
    try{
     const r=await fetch('/api/approve-batch',{method:'POST',
@@ -111,7 +111,7 @@ function renderBulk(data){
       body:JSON.stringify({startDate:date.value,expectedDates,entries:selected.map(p=>({slug:p.slug,branch:p.branch,sha:p.sha}))})
     });
     const response=await r.json();if(!r.ok||!response.ok)throw Error(response.error||'一括承認に失敗しました');
-    show(response.scheduled.length+'本を一括承認し、毎日朝8時の予約に登録しました。');
+    show(response.scheduled.length+'本を一括承認し、毎日朝7時の予約に登録しました。');
     await refresh();
    }catch(e){note.textContent='登録できませんでした：'+e.message;btn.disabled=false;selectAll.disabled=false}
   });

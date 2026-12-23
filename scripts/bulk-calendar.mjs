@@ -13,10 +13,10 @@ export function proposedDays(count,startDate,occupied,nowMillis=Date.now()){
  const result=[];let d=startDate;
  for(let i=0;i<count;i++){
   for(let attempt=0;attempt<370;attempt++){
-   if(!occupied.has(d)&&Date.parse(d+'T08:00:00+09:00')>nowMillis+60000)break;
+   if(!occupied.has(d)&&Date.parse(d+'T07:00:00+09:00')>nowMillis+60000)break;
    d=nextDay(d);
   }
-  if(occupied.has(d)||Date.parse(d+'T08:00:00+09:00')<=nowMillis+60000)throw Error('空いている公開日を確保できません');
+  if(occupied.has(d)||Date.parse(d+'T07:00:00+09:00')<=nowMillis+60000)throw Error('空いている公開日を確保できません');
   result.push(d);occupied.add(d);d=nextDay(d);
  }
  return result;

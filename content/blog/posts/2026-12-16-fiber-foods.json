@@ -7,12 +7,12 @@
   "updatedAt": null,
   "category": "栄養・食生活",
   "image": "/iza-yokohama/assets/images/blog/2026-12-16-fiber-foods-cover.webp",
-  "imageAlt": "台所で野菜を切る女性と家族のイメージ",
-  "imageStatus": "awaiting-file",
+  "imageAlt": "台所で野菜を切る女性と家族のイメージ（AI生成イメージ）",
+  "imageStatus": "ready",
   "imageFilename": "2026-12-16-fiber-foods-cover.webp",
   "introduction": "「食物繊維をとりましょう」と聞いても、どんな食品を選べばよいか迷うことはありませんか。特定の食品だけを食べるより、普段の食卓に少しずつ選択肢を増やす方が続けやすい場合があります。",
   "sections": {
-    "theme": "厚生労働省のe-ヘルスネットでは、食物繊維の多い食品として、押し麦、そば、さつまいも、納豆、ごぼう、ブロッコリー、きのこ類、果物などが紹介されています。一つの食品に頼らず組み合わせることができます。",
+    "theme": "厚生労働省のe-ヘルスネットでは、食物繊維を含む食品として、穀類、いも類、豆類、野菜、きのこ、果物などが紹介されています。例えば押し麦、さつまいも、納豆、ごぼうなどを日常の食卓に組み合わせることができます。",
     "background": "食物繊維は人の消化酵素で分解されにくい成分で、食生活の質を考える上で重要です。ただし、食物繊維だけを多くとれば健康問題が解決するというわけではありません。食事全体のバランスや、体調に合わせた量の調整が必要です。",
     "dailyPoints": "例えば、いつものごはんに押し麦を少し混ぜる、汁物にきのこや野菜を加える、副菜に豆類を選ぶなどの方法があります。買い物の際に、調理が簡単な冷凍野菜や水煮の豆を取り入れるのも一つの手です。",
     "actions": "今日の食事を振り返り、野菜・豆類・きのこ・穀類の中から取り入れやすいものを一つ選びましょう。量を急に増やすのではなく、いつもの食事と置き換えたり追加したりして、体調を見ながら続けます。",
@@ -22,14 +22,22 @@
   "sources": [
     {
       "title": "厚生労働省 e-ヘルスネット「食物繊維の必要性と健康」",
-      "url": "https://kennet.mhlw.go.jp/information/information/food/e-05-001",
-      "checkedAt": "2026-12-11"
+      "url": "https://kennet.mhlw.go.jp/information/food/e-05-001.html",
+      "checkedAt": "2026-12-24"
     }
   ],
   "relatedActivities": [],
   "relatedPosts": [],
   "scheduledAt": null,
-  "editorialNote": "写真風の表紙を登録済み。本文挿絵1〜2枚および記事プレビューの検証が未完了のため承認不可。",
+  "editorialNote": "本人の毎朝2本公開の委任により、一次資料・本文・画像2枚を審査。実画像を目視し、生成と画像バイナリを検証。",
   "evidenceNotes": "記載した公的な一次情報を確認。医療効果の保証や原因の一律断定を避けた。",
-  "aiGeneratedAt": "2026-12-11"
+  "aiGeneratedAt": "2026-12-11",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2026-12-16-fiber-foods-daily.webp",
+      "alt": "麦入りご飯、野菜ときのこの汁物、枝豆を組み合わせた食卓",
+      "caption": "イメージ画像：いつもの食卓に、穀類・野菜・豆類などを組み合わせる例です。",
+      "afterSection": "dailyPoints"
+    }
+  ]
 }

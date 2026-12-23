@@ -85,14 +85,16 @@ jobs:
               expected = [(post["image"], post["imageAlt"])] + [(i["src"], i["alt"]) for i in post["images"]]
               assert 2 <= len(expected) <= 3 and len(set(s for s, _ in expected)) == len(expected), "Image count invalid"
               assert parser.images == expected, "Article image tags/alt/order mismatch"
-              listing = get(PREFIX + "blog/", "text/html").decode("utf-8")
-              # GitHub Pages may return text/javascript or application/javascript; allow both.
-              path = PREFIX + "assets/js/blog-posts.js"
-              req = urllib.request.Request(BASE + path + "?verification=" + str(time.time_ns()), headers={"Cache-Control":"no-cache"})
-              with urllib.request.urlopen(req, timeout=15) as res:
-                  assert res.status == 200 and res.headers.get_content_type() in ("text/javascript", "application/javascript"), "Blog index script unavailable"
-                  data = res.read().decode("utf-8")
-              assert slug in listing or (slug in data and post["title"] in data and "blog-posts.js" in listing), "Article missing from live blog index"
+              # Test the exact ordinary public URL a new visitor opens, with no cache-busting query.
+              listing_url = BASE + PREFIX + "blog/"
+              plain = urllib.request.Request(listing_url, headers={"User-Agent": "IzaYokohamaPublicationVerifier/1.0"})
+              with urllib.request.urlopen(plain, timeout=15) as res:
+                  assert res.status == 200 and res.headers.get_content_type() == "text/html", "Public blog index unavailable"
+                  listing = res.read().decode("utf-8")
+              assert "PUBLIC_POST_LIST:start" in listing, "Old JavaScript-dependent blog index still served"
+              assert article in listing and post["title"] in listing, "Article missing from ordinary public blog index"
+              assert BASE + PREFIX + "blog/" in listing, "Canonical blog URL not updated"
+              print(f"PUBLIC_LIST_OK date={TODAY} slug={slug} url={listing_url}", flush=True)
               mime = {".webp":"image/webp", ".png":"image/png", ".jpg":"image/jpeg", ".jpeg":"image/jpeg", ".avif":"image/avif"}
               proofs = []
               for src, alt in expected:

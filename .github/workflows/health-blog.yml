@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - 'content/blog/publish-request.json'
+      - 'scripts/build-blog.mjs' # Deploy maintenance changes to the generated blog listing
 
 permissions:
   contents: write
@@ -60,7 +61,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/blog/posts assets/js/blog-posts.js blog
+          git add content/blog/posts assets/js/blog-posts.js blog index.html
           if ! git diff --cached --quiet; then
             git commit -m "Publish reviewed scheduled health blog articles"
             git push

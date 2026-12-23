@@ -41,6 +41,42 @@ const publicPosts = published.map(({ slug, category, publishedAt, title, descrip
 await writeFile(path.join(root, "assets/js/blog-posts.js"), `// scripts/build-blog.mjs により生成。直接編集しないでください。\nwindow.BLOG_CATEGORIES = ${JSON.stringify(categories, null, 2)};\nwindow.BLOG_POSTS = ${JSON.stringify(publicPosts, null, 2)};\n`);
 
 const esc = (value = "") => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+
+/* Render the public index into HTML at build time. Cached JavaScript must not
+   decide which articles appear. The existing main.js still handles filters. */
+const postCards = publicPosts.map(post => `
+    <article class="post-item" data-category="${esc(post.category)}">
+      <a class="post-image-link blog-photo-frame" href="${esc(post.href)}" aria-label="${esc(post.title)}を読む"><img class="post-image" src="${esc(post.image)}" alt="${esc(post.imageAlt)}" loading="lazy" width="1200" height="675" data-blog-photo>${post.imageStatus === "awaiting-file" ? '<span class="blog-image-unassigned" role="status">アイキャッチ写真 未設定</span>' : ""}</a>
+      <div><p class="meta"><span>${esc(post.category)}</span><time datetime="${esc(post.dateISO)}">${esc(post.date)}</time></p><h3><a href="${esc(post.href)}">${esc(post.title)}</a></h3><p>${esc(post.summary)}</p><a class="read-more" href="${esc(post.href)}" aria-label="${esc(post.title)}の続きを読む">続きを読む <span aria-hidden="true">→</span></a></div>
+    </article>`).join("") || '<p class="empty-posts">現在公開中の記事はありません。</p>';
+const filterButtons = '<button data-filter="all" aria-pressed="true">すべて</button>' +
+  categories.map(({name}) => `<button data-filter="${esc(name)}" aria-pressed="false">${esc(name)}</button>`).join("");
+function replaceRegion(html, initial, marker, content) {
+  const start = '<!-- ' + marker + ':start -->';
+  const end = '<!-- ' + marker + ':end -->';
+  const replacement = start + content + end;
+  if (html.includes(start) && html.includes(end)) {
+    const from = html.indexOf(start), to = html.indexOf(end, from) + end.length;
+    if (to < from + start.length) throw new Error('Malformed region: ' + marker);
+    return html.slice(0, from) + replacement + html.slice(to);
+  }
+  if (!html.includes(initial)) throw new Error('Missing region: ' + marker);
+  return html.replace(initial, () => replacement);
+}
+for (const indexPath of ["blog/index.html", "index.html"]) {
+  const file = path.join(root, indexPath);
+  let html = await readFile(file, "utf8");
+  html = replaceRegion(html, '<div class="post-list" data-posts></div>',
+    "PUBLIC_POST_LIST", '<div class="post-list">' + postCards + '</div>');
+  if (indexPath === "blog/index.html") {
+    html = replaceRegion(html, '<div class="filter" data-blog-categories aria-label="カテゴリーで絞り込む"></div>',
+      "PUBLIC_POST_FILTERS", '<div class="filter" aria-label="カテゴリーで絞り込む">' + filterButtons + '</div>');
+  }
+  html = html.replaceAll("https://marumarukamekame.github.io/iza-yokohama", "https://mochizukishinshin.github.io/iza-yokohama");
+  html = html.replace(/<script src="\/iza-yokohama\/assets\/js\/blog-posts\.js(?:\?[^"]*)?"><\/script>/g, "");
+  await writeFile(file, html);
+}
+
 const photoMarkup = (post) => `<div class="blog-photo-frame blog-hero-image"><img src="${esc(post.image)}" alt="${esc(post.imageAlt)}" width="1200" height="675" data-blog-photo>${post.imageStatus === "awaiting-file" ? `<span class="blog-image-unassigned" role="status"><strong>記事画像 未設定</strong><span>${esc(post.imageFilename)} に画像を配置してください</span></span>` : ""}</div>`;
 const inlineImage = (post, placement) => (post.images || []).filter(x => x.afterSection === placement).map(img =>
   `<figure class="blog-explainer-figure"><img src="${esc(img.src)}" alt="${esc(img.alt)}" loading="lazy" decoding="async" width="1200" height="675"><figcaption>${esc(img.caption || img.alt)}</figcaption></figure>`

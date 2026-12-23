@@ -10,10 +10,16 @@ const nowMillis = now.getTime();
 const categories = JSON.parse(await readFile(path.join(root, "content/blog/categories.json"),"utf8"));
 const allowed = new Set(categories.map(c => c.name));
 let count = 0;
-
-for (const filename of (await readdir(postDir)).filter(n => n.endsWith(".json")).sort()) {
+const entries = await Promise.all((await readdir(postDir)).filter(n => n.endsWith(".json")).sort().map(async filename => {
   const file = path.join(postDir, filename);
-  const post = JSON.parse(await readFile(file, "utf8"));
+  return {filename,file,post:JSON.parse(await readFile(file,"utf8"))};
+}));
+const already = entries.filter(({post})=>post.status==="published" && post.publishedAt===todayJST).length;
+const slots = Math.max(0,2-already);
+const jstHour = Number(new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Tokyo",hour:"2-digit",hourCycle:"h23"}).format(now));
+entries.sort((a,b)=>String(a.post.scheduledAt||"").localeCompare(String(b.post.scheduledAt||"")) || a.filename.localeCompare(b.filename));
+for (const {filename,file,post} of entries) {
+  if(jstHour<7 || count>=slots) break;
   if (post.status !== "approved") continue;
   if (!post.scheduledAt || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+09:00$/.test(post.scheduledAt)) {
     throw new Error(filename + ": scheduledAt must be ISO date/time +09:00, e.g. 2027-01-04T09:00:00+09:00");

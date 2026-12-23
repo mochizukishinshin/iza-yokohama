@@ -59,7 +59,7 @@ async function approve(q){
  verify(v.post,q.branch);
  const current=await queue();
  if([...current.approved,...current.published].some(p=>p.slug===q.slug))throw Error('この記事は登録済みです');
- if(current.approved.some(p=>p.scheduledAt===q.scheduledAt))throw Error('予約日時が重複しています');
+ if(current.approved.filter(p=>p.scheduledAt===q.scheduledAt).length>=2)throw Error('その日の予約上限2本に達しています');
  const reviewer=gh('/user').login;if(!reviewer)throw Error('承認者を確認できません');
  for(const src of [v.post.image,...v.post.images.map(i=>i.src)]){
   const imagePath=src.replace(/^\/iza-yokohama\//,'');
@@ -106,13 +106,13 @@ async function approveBatch(q){
   const main=gh(base+'/branches/main'),mainSha=main.commit.sha;
   const mainFiles=gitTree(mainSha);
   const branchFiles=gitTree(pr.head.sha);
-  const existing=new Set(),reserved=new Set();
+  const existing=new Set(),reserved=new Map();
   for(const [path,entry] of mainFiles.files){
    if(!pattern.test(path))continue;
    const p=readPost(path,'main').post;
    if(['approved','published'].includes(p.status)){
     existing.add(p.slug);
-    if(p.status==='approved'&&validDate((p.scheduledAt||'').slice(0,10)))reserved.add(p.scheduledAt.slice(0,10));
+    if(p.status==='approved'&&validDate((p.scheduledAt||'').slice(0,10))){const d=p.scheduledAt.slice(0,10);reserved.set(d,(reserved.get(d)||0)+1);}
    }
   }
   const accepted=[];

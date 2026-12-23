@@ -4,7 +4,6 @@ on:
     branches: [main]
     paths:
       - 'content/blog/verification-request.json'
-      - '.github/workflows/health-blog-public-verify.yml'
   workflow_run:
     workflows: ["Scheduled health blog publishing"]
     branches: [main]
@@ -24,7 +23,7 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - name: Verify today's live article and every image byte
+      - name: Verify today's live articles and every image byte
         shell: bash
         run: |
           python3 - <<'PY'
@@ -104,17 +103,19 @@ jobs:
                   proofs.append(f"IMAGE_OK {src} bytes={len(actual)} sha256={hashlib.sha256(actual).hexdigest()}")
               print(f"PUBLIC_ARTICLE_OK date={TODAY} slug={slug} url={BASE + article}", flush=True)
               for proof in proofs: print(proof, flush=True)
-              print(f"PUBLIC_VERIFY_OK image_count={len(proofs)} date={TODAY}", flush=True)
+              print(f"PUBLIC_VERIFY_OK image_count={len(proofs)} date={TODAY} slug={slug}", flush=True)
 
           posts = [json.loads(p.read_text(encoding="utf-8")) for p in (ROOT / "content/blog/posts").glob("*.json")]
           today = [p for p in posts if p.get("status") == "published" and p.get("publishedAt") == TODAY]
-          assert len(today) == 1, f"Expected exactly one published article for {TODAY}, found {len(today)}"
+          assert 1 <= len(today) <= 2, f"Expected 1–2 published articles for {TODAY}, found {len(today)}"
           for attempt in range(5):
               try:
-                  verify(today[0])
+                  for post in today: verify(post)
                   break
               except Exception as exc:
                   print(f"Attempt {attempt+1}/5: {exc}", flush=True)
                   if attempt == 4: raise
                   time.sleep(15)
+          print(f"PUBLIC_DAILY_COUNT actual={len(today)} expected=2 date={TODAY}", flush=True)
+          assert len(today)==2, f"Daily target incomplete: {len(today)}/2 articles"
           PY

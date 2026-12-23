@@ -53,7 +53,7 @@ function renderBulk(data){
   if(!groups.has(p.branch))groups.set(p.branch,[]);
   groups.get(p.branch).push(p);
  }
- const usedDays=new Set((data.approved||[]).map(x=>(x.scheduledAt||'').slice(0,10)).filter(Boolean));
+ const usedDays=new Map();for(const p of data.approved||[]){const d=(p.scheduledAt||'').slice(0,10);if(d)usedDays.set(d,(usedDays.get(d)||0)+1);}
  root.replaceChildren();
  for(const [branch,posts] of groups){
   posts.sort((a,b)=>a.slug.localeCompare(b.slug,'ja'));
@@ -84,17 +84,17 @@ function renderBulk(data){
   let expectedDates=[];
   const update=()=>{
    const selected=choose();
-   const occupied=new Set(usedDays),days=[];
+   const occupied=new Map(usedDays),days=[];
    let d=date.value;
    if(!d||d<date.min){plan.replaceChildren();note.textContent='未来の公開開始日を選択してください。';btn.disabled=true;return}
    for(const p of selected){
-    let attempts=0;while(occupied.has(d)&&attempts++<370)d=plusDay(d);
+    let attempts=0;while((occupied.get(d)||0)>=2&&attempts++<370)d=plusDay(d);
     if(attempts>=370)break;
-    occupied.add(d);days.push({p,date:d});d=plusDay(d);
+    occupied.set(d,(occupied.get(d)||0)+1);days.push({p,date:d});if(occupied.get(d)>=2)d=plusDay(d);
    }
    expectedDates=days.map(x=>x.date);
    plan.replaceChildren(...days.map(x=>el('li',x.date+'　朝7:00 ─ '+x.p.title)));
-   note.textContent=selected.length+'本を1日1本で予約します。予約済みの日付があれば空いている次の日を使います。';
+   note.textContent=selected.length+'本を1日最大2本で予約します。1枠空いていれば埋め、2本予約済みの日だけ飛ばします。';
    btn.disabled=selected.length===0||days.length!==selected.length;
   };
   for(const x of choices)x.check.addEventListener('change',update);

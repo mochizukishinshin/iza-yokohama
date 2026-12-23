@@ -1,7 +1,8 @@
 name: Scheduled health blog publishing
 on:
   schedule:
-    - cron: '0 22 * * *' # Every day 07:00 JST (22:00 UTC previous day); execution may be delayed
+    - cron: '45 21 * * *' # Prewarm at 06:45 JST; publication gate remains 07:00 JST
+    - cron: '5 22 * * *' # Independent 07:05 JST fallback if the first scheduled run is delayed
   workflow_dispatch:
   # A due-only recovery request from the approved publishing automation.
   push:
@@ -21,6 +22,7 @@ concurrency:
 jobs:
   publish-and-deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -33,6 +35,23 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Wait until 07:00 JST on scheduled runs
+        if: github.event_name == 'schedule'
+        shell: bash
+        run: |
+          export TZ=Asia/Tokyo
+          now=$(date +%s)
+          target=$(date -d "$(date +%F) 07:00:00" +%s)
+          if (( now < target )); then
+            echo "Waiting $((target-now)) seconds until 07:00 JST"
+            sleep "$((target-now))"
+          fi
+          echo "Publication gate reached: $(date -Iseconds)"
+      - name: Refresh main after the publication gate
+        run: |
+          git fetch origin main
+          git checkout main
+          git merge --ff-only origin/main
       - name: Publish approved due articles
         run: node scripts/publish-scheduled.mjs
       - name: Rebuild blog and validate

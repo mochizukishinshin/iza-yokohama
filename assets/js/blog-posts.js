@@ -43,6 +43,28 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
   {
+    "category": "運動",
+    "date": "2026.12.24",
+    "dateISO": "2026-12-24",
+    "title": "座りっぱなしの時間に、小さな動きを挟む習慣",
+    "summary": "デスクワークやテレビの合間に、無理なく座位時間を区切る工夫を考えます。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-14-sitting-breaks-cover.webp",
+    "imageAlt": "自宅のデスクワークの合間に背伸びをする女性のイメージ（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-14-sitting-breaks.html"
+  },
+  {
+    "category": "栄養・食生活",
+    "date": "2026.12.24",
+    "dateISO": "2026-12-24",
+    "title": "食物繊維は何からとる？いつもの食卓で増やす方法",
+    "summary": "豆類、野菜、穀類など、身近な食品から食物繊維を取り入れるヒントを紹介します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-16-fiber-foods-cover.webp",
+    "imageAlt": "台所で野菜を切る女性と家族のイメージ（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-16-fiber-foods.html"
+  },
+  {
     "category": "高齢者の健康",
     "date": "2026.12.22",
     "dateISO": "2026-12-22",

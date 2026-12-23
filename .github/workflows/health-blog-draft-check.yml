@@ -1,0 +1,39 @@
+name: Validate blog drafts and their images
+on:
+  pull_request:
+    paths:
+      - 'content/blog/posts/**'
+      - 'assets/images/blog/**'
+      - 'scripts/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check admin JavaScript syntax
+        run: node --check scripts/local-blog-admin.mjs
+      - name: Check blog data
+        run: npm run blog:validate
+      - name: Ensure approved-ready images exist
+        run: node scripts/check-draft-images.mjs
+      - name: Smoke-test review queue and preview of image assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/local-blog-admin.mjs > /tmp/blog-review-server.log 2>&1 &
+          ADMIN_PID=$!
+          trap 'kill "$ADMIN_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 15); do
+            if curl -fsS http://127.0.0.1:4187/admin/ > /dev/null; then
+              break
+            fi
+            sleep 2
+          done
+          node scripts/test-blog-admin-smoke.mjs || { cat /tmp/blog-review-server.log; exit 1; }

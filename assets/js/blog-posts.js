@@ -43,15 +43,37 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
   {
+    "category": "高齢者の健康",
+    "date": "2026.12.22",
+    "dateISO": "2026-12-22",
+    "title": "冬のお風呂、入る前に確認したい安全ポイント",
+    "summary": "寒い季節の入浴で起こり得る事故を減らすために、脱衣所の暖房、湯温、入浴時間、家族との声かけを確認します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-test-safe-winter-bath-cover.webp",
+    "imageAlt": "家族に見守られながら手すりを利用して浴室に入る高齢女性のイメージ（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-test-safe-winter-bath.html"
+  },
+  {
+    "category": "高齢者の健康",
+    "date": "2026.12.20",
+    "dateISO": "2026-12-20",
+    "title": "家の中の転倒を防ぐために。まずは床と明かりを見直そう",
+    "summary": "自宅でのつまずきや転倒を減らすために、床の物、コード、滑りやすい場所、段差、照明などを確認する方法を紹介します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-test-home-fall-prevention-cover.webp",
+    "imageAlt": "明るい日本の住宅で高齢女性と家族が床の状態を確認する様子（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-test-home-fall-prevention.html"
+  },
+  {
     "category": "運動",
     "date": "2026.08.14",
     "dateISO": "2026-08-14",
     "title": "横浜のまちで始める、無理のないウォーキング習慣",
     "summary": "通勤や買い物、公園散策を活用して、体調に合わせた歩く習慣を続けるためのポイントを紹介します。",
-    "image": "/marugameseiko/assets/yokohama-walking.png",
+    "image": "/iza-yokohama/assets/yokohama-walking.png",
     "imageAlt": "横浜らしい海沿いの街並みを自然なペースで歩く40代から50代の女性",
     "imageStatus": "ready",
-    "href": "/marugameseiko/blog/2026-08-yokohama-walking.html"
+    "href": "/iza-yokohama/blog/2026-08-yokohama-walking.html"
   },
   {
     "category": "栄養・食生活",
@@ -59,10 +81,10 @@ window.BLOG_POSTS = [
     "dateISO": "2026-08-10",
     "title": "忙しい日も整えやすい、毎日の食事の組み立て方",
     "summary": "主食・主菜・副菜を手がかりに、無理なく食事のバランスを見直す実践的なヒントを紹介します。",
-    "image": "/marugameseiko/assets/balanced-meal.png",
+    "image": "/iza-yokohama/assets/balanced-meal.png",
     "imageAlt": "野菜、主食、たんぱく質をバランスよく盛り付けた日常的な家庭料理",
     "imageStatus": "ready",
-    "href": "/marugameseiko/blog/2026-08-balanced-meals.html"
+    "href": "/iza-yokohama/blog/2026-08-balanced-meals.html"
   },
   {
     "category": "睡眠",
@@ -70,9 +92,9 @@ window.BLOG_POSTS = [
     "dateISO": "2026-08-06",
     "title": "朝の光から整える、心地よい睡眠リズム",
     "summary": "朝の光、日中の過ごし方、就寝前の環境を見直し、自分に合う睡眠リズムを整えるヒントを紹介します。",
-    "image": "/marugameseiko/assets/better-sleep.png",
+    "image": "/iza-yokohama/assets/better-sleep.png",
     "imageAlt": "朝の自然光がやさしく差し込む清潔で落ち着いた寝室",
     "imageStatus": "ready",
-    "href": "/marugameseiko/blog/2026-08-better-sleep.html"
+    "href": "/iza-yokohama/blog/2026-08-better-sleep.html"
   }
 ];

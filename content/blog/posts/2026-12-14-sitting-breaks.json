@@ -1,6 +1,6 @@
 {
   "slug": "2026-12-14-sitting-breaks",
-  "status": "draft",
+  "status": "approved",
   "title": "座りっぱなしの時間に、小さな動きを挟む習慣",
   "description": "デスクワークやテレビの合間に、無理なく座位時間を区切る工夫を考えます。",
   "publishedAt": null,
@@ -28,8 +28,8 @@
   ],
   "relatedActivities": [],
   "relatedPosts": [],
-  "scheduledAt": null,
-  "editorialNote": "本人委任のChatGPTによる審査。2026-12-23に厚生労働省の一次情報・原稿・表紙と挿絵の実画像を目視確認。画像のGit Blob SHA照合および既存の本番公開処理を作業用コピーで検査。",
+  "scheduledAt": "2026-12-24T07:00:00+09:00",
+  "editorialNote": "本人委任のChatGPTによる審査。2026-12-23に厚生労働省の一次情報・原稿・表紙と挿絵の実画像を目視確認。画像のGit Blob SHA照合および既存の本番公開処理を作業用コピーで検査。\n2026-12-24 本人の指示により公開時刻を毎朝07:00 JSTに変更。",
   "evidenceNotes": "厚生労働省の成人版ガイドの座位行動中断および立位困難者も可能な範囲で身体を動かす推奨に基づく。短い休憩のみで疾病予防を保証しない。",
   "aiGeneratedAt": "2026-12-11",
   "images": [
@@ -39,5 +39,7 @@
       "caption": "イメージ画像：作業の合間に立ち上がり、無理のない範囲で少し歩いてみましょう。",
       "afterSection": "dailyPoints"
     }
-  ]
+  ],
+  "reviewedBy": "mochizukishinshin",
+  "reviewedAt": "2026-12-23"
 }

@@ -27,22 +27,38 @@ if ! gh auth status >/dev/null 2>&1; then
   exit 1
 fi
 LOGIN="$(gh api /user --jq .login 2>/dev/null || true)"
-if [[ -z "$LOGIN" ]]; then
+if [[ -z "${LOGIN}" ]]; then
   echo "GitHub認証を確認できませんでした。gh auth login を実行してください。"
   exit 1
 fi
-if ! gh api /repos/mochizukishinshin/marugameseiko --jq .full_name >/dev/null 2>&1; then
+if ! gh api /repos/mochizukishinshin/iza-yokohama --jq .full_name >/dev/null 2>&1; then
   echo "対象リポジトリの読み取り権限を確認できません。"
   exit 1
 fi
-CAN_PUSH="$(gh api /repos/mochizukishinshin/marugameseiko --jq '.permissions.push' 2>/dev/null || echo false)"
+CAN_PUSH="$(gh api /repos/mochizukishinshin/iza-yokohama --jq '.permissions.push' 2>/dev/null || echo false)"
 if [[ "$CAN_PUSH" != "true" ]]; then
-  echo "現在のGitHubアカウント ($LOGIN) は閲覧のみで、記事の承認・予約に必要な書き込み権限がありません。"
-  echo "リポジトリ所有者 mochizukishinshin に、Settings → Collaborators → Add people から $LOGIN を招待してもらい、招待を承諾してください。"
+  echo "現在のGitHubアカウント (${LOGIN}) は閲覧のみで、記事の承認・予約に必要な書き込み権限がありません。"
+  echo "リポジトリ所有者 mochizukishinshin に、Settings → Collaborators → Add people から ${LOGIN} を招待してもらい、招待を承諾してください。"
   echo "その後このスクリプトを再実行してください。"
   exit 1
 fi
-echo "ログイン確認: $LOGIN（書き込み権限あり）"
+# Bring the local review screen up to date on every launch when this is a clean clone.
+# Never overwrite the administrator's uncommitted changes, and never force-reset.
+if command -v git >/dev/null 2>&1 && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+  REMOTE="$(git remote get-url origin 2>/dev/null || true)"
+  if [[ "$REMOTE" == *mochizukishinshin/iza-yokohama* ]]; then
+    if [[ -z "$(git status --porcelain --untracked-files=no 2>/dev/null)" ]]; then
+      if git pull --ff-only --quiet; then
+        echo "管理プログラムを最新版に更新しました。"
+      else
+        echo "自動更新に失敗しました。現在のファイルで起動します。必要に応じてgit pullを確認してください。"
+      fi
+    else
+      echo "Mac内に編集中のファイルがあるため自動更新をスキップしました。"
+    fi
+  fi
+fi
+echo "ログイン確認: ${LOGIN}（書き込み権限あり）"
 echo "ブラウザで次のURLを開いてください:"
 echo "  http://127.0.0.1:4187/admin/"
 echo "このターミナルを閉じると、管理画面は停止します。予約公開処理は停止しません。"

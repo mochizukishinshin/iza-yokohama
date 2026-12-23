@@ -19,7 +19,7 @@
 
 画像生成機能は現在の下書きスクリプトには接続していません。存在しない写真を生成済みとして扱わないため、新規下書きは次の状態で保存します。
 
-- `image`: `/marugameseiko/assets/images/blog/<imageFilename>`（GitHub Pagesのサブディレクトリ対応済みの配置先）
+- `image`: `/iza-yokohama/assets/images/blog/<imageFilename>`（GitHub Pagesのサブディレクトリ対応済みの配置先）
 - `imageAlt`: 選定する写真内容の代替テキスト
 - `imageStatus: "awaiting-file"`
 - `imageFilename`: 保存予定のファイル名

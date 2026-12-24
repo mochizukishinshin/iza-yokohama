@@ -1,10 +1,10 @@
 {
-  "requestedFor": "2026-12-24",
-  "requestedAt": "2026-12-23T22:03:11.126Z",
-  "slug": "2026-12-14-sitting-breaks",
+  "requestedFor": "2026-12-25",
+  "requestedAt": "2026-12-24T22:44:41.781Z",
+  "slug": "2026-12-test-reduce-salt",
   "slugs": [
-    "2026-12-14-sitting-breaks",
-    "2026-12-16-fiber-foods"
+    "2026-12-test-reduce-salt",
+    "2026-12-15-floss-care"
   ],
-  "reason": "Scheduled publishing not started after 07:00 JST"
+  "reason": "Restore missing 07:00 JST publication after completion and delegated review of today's two articles"
 }

@@ -43,6 +43,28 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
   {
+    "category": "予防・セルフケア",
+    "date": "2026.12.25",
+    "dateISO": "2026-12-25",
+    "title": "歯ブラシだけで終わらせない、歯と歯の間のケア",
+    "summary": "歯間ブラシやデンタルフロスを、無理なく日々の歯みがきに取り入れる考え方です。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-15-floss-care-cover.webp",
+    "imageAlt": "歯ブラシ、デンタルフロス、歯間ブラシを並べた洗面台（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-15-floss-care.html"
+  },
+  {
+    "category": "栄養・食生活",
+    "date": "2026.12.25",
+    "dateISO": "2026-12-25",
+    "title": "減塩は「我慢」だけじゃない。毎日の食卓で始める小さな工夫",
+    "summary": "しょうゆやみそ、加工食品に含まれる食塩を意識しながら、味を楽しんで塩分を控えるための具体策を紹介します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-test-reduce-salt-cover.webp",
+    "imageAlt": "焼き魚、野菜、レモンなどを盛りつけた和食の食卓（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-test-reduce-salt.html"
+  },
+  {
     "category": "運動",
     "date": "2026.12.24",
     "dateISO": "2026-12-24",

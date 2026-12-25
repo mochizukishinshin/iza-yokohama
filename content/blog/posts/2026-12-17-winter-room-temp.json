@@ -6,10 +6,10 @@
   "publishedAt": null,
   "updatedAt": null,
   "category": "予防・セルフケア",
-  "image": "/iza-yokohama/assets/images/blog/2026-12-17-winter-room-temp.svg",
-  "imageAlt": "窓辺の温度計と暖かい室内の様子を描いたオリジナルイラスト",
-  "imageStatus": "awaiting-file",
-  "imageFilename": "2026-12-17-winter-room-temp.svg",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-17-winter-room-temp-cover.webp",
+  "imageAlt": "冬のリビングに置いた温度計（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2026-12-17-winter-room-temp-cover.webp",
   "introduction": "冬になると、リビングは暖かくても寝室や廊下は冷えていることがあります。外気温だけでなく、家の中で過ごす場所の温度にも目を向けてみましょう。",
   "sections": {
     "theme": "厚生労働省が公開する室温と健康に関する資料では、冬の寒い室内環境と健康の関連を取り上げ、WHOの住宅と健康に関する推奨も紹介しています。どの家も同じ温度にすれば安心という単純な話ではありませんが、室温を確かめる習慣は役立ちます。",
@@ -23,13 +23,21 @@
     {
       "title": "厚生労働省 e-健康づくりネット「室温と高血圧、睡眠の関係」",
       "url": "https://kennet.mhlw.go.jp/tools/tools_temperature/index.html",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-26"
     }
   ],
   "relatedActivities": [],
   "relatedPosts": [],
   "scheduledAt": null,
-  "editorialNote": "表紙・本文挿絵の高品質画像2〜3枚が未登録。単純図形SVGは採用せず、画像生成機能による品質確認済み画像が揃うまで承認禁止。",
+  "editorialNote": "2026-12-26 公的出典と本文、生成画像2枚の目視検査、Git Blob SHAを確認。",
   "evidenceNotes": "記載した公的な一次情報を確認。医療効果の保証や原因の一律断定を避けた。",
-  "aiGeneratedAt": "2026-12-11"
+  "aiGeneratedAt": "2026-12-11",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2026-12-17-winter-room-temp-daily.webp",
+      "alt": "室温を確かめる女性（AI生成イメージ）",
+      "caption": "室温を確かめる女性（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ]
 }

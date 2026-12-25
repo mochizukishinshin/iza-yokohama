@@ -6,10 +6,10 @@
   "publishedAt": null,
   "updatedAt": null,
   "category": "メンタルヘルス",
-  "image": "/iza-yokohama/assets/images/blog/2026-12-19-stress-small-care.svg",
-  "imageAlt": "温かい飲み物と植物のそばで静かに休む人を描いたオリジナルイラスト",
-  "imageStatus": "awaiting-file",
-  "imageFilename": "2026-12-19-stress-small-care.svg",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-19-stress-small-care-cover.webp",
+  "imageAlt": "窓辺で休憩する女性（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2026-12-19-stress-small-care-cover.webp",
   "introduction": "忙しい日が続くと、疲れや緊張が当たり前になり、休むきっかけを見つけにくいことがあります。ストレスを感じることは特別なことではありませんが、つらさを一人だけで抱える必要はありません。",
   "sections": {
     "theme": "厚生労働省の「こころの耳」では、ストレスを感じたときのセルフケアとして、気分転換やリラクセーション、周囲の人への相談などを紹介しています。自分に合う方法を複数持つことが役立つ場合があります。",
@@ -23,13 +23,21 @@
     {
       "title": "厚生労働省「こころの耳：ストレスチェックを受けた後のセルフケア」",
       "url": "https://kokoro.mhlw.go.jp/aftersc-selfcare/",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-26"
     }
   ],
   "relatedActivities": [],
   "relatedPosts": [],
   "scheduledAt": null,
-  "editorialNote": "表紙・本文挿絵の高品質画像2〜3枚が未登録。単純図形SVGは採用せず、画像生成機能による品質確認済み画像が揃うまで承認禁止。",
+  "editorialNote": "2026-12-26 公的出典と本文、生成画像2枚の目視検査、Git Blob SHAを確認。",
   "evidenceNotes": "記載した公的な一次情報を確認。医療効果の保証や原因の一律断定を避けた。",
-  "aiGeneratedAt": "2026-12-11"
+  "aiGeneratedAt": "2026-12-11",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2026-12-19-stress-small-care-daily.webp",
+      "alt": "信頼できる人と話す女性（AI生成イメージ）",
+      "caption": "信頼できる人と話す女性（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ]
 }

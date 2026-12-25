@@ -6,10 +6,10 @@
   "publishedAt": null,
   "updatedAt": null,
   "category": "予防・セルフケア",
-  "image": "/iza-yokohama/assets/images/blog/2026-12-20-daily-hydration.svg",
-  "imageAlt": "水の入ったグラスと水筒、時計を描いたオリジナルイラスト",
-  "imageStatus": "awaiting-file",
-  "imageFilename": "2026-12-20-daily-hydration.svg",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-20-daily-hydration-cover.webp",
+  "imageAlt": "机の上の水と水筒（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2026-12-20-daily-hydration-cover.webp",
   "introduction": "忙しくしていると、飲み物を用意したまま夕方になってしまうことがあります。水分補給は暑い季節だけの話ではありません。日々の習慣として、飲むきっかけを考えてみましょう。",
   "sections": {
     "theme": "厚生労働省は熱中症予防の情報で、のどの渇きを感じなくてもこまめに水分を補給するよう呼びかけています。大量の発汗を伴う状況では塩分の補給が必要になることもありますが、普段の生活で一律に塩分を増やす必要があるわけではありません。",
@@ -23,13 +23,21 @@
     {
       "title": "厚生労働省「熱中症予防のために」",
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212502.html",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-26"
     }
   ],
   "relatedActivities": [],
   "relatedPosts": [],
   "scheduledAt": null,
-  "editorialNote": "表紙・本文挿絵の高品質画像2〜3枚が未登録。単純図形SVGは採用せず、画像生成機能による品質確認済み画像が揃うまで承認禁止。",
+  "editorialNote": "2026-12-26 公的出典と本文、生成画像2枚の目視検査、Git Blob SHAを確認。",
   "evidenceNotes": "記載した公的な一次情報を確認。医療効果の保証や原因の一律断定を避けた。",
-  "aiGeneratedAt": "2026-12-11"
+  "aiGeneratedAt": "2026-12-11",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2026-12-20-daily-hydration-daily.webp",
+      "alt": "家事の合間に水を飲む女性（AI生成イメージ）",
+      "caption": "家事の合間に水を飲む女性（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ]
 }

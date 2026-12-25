@@ -1,10 +1,10 @@
 {
-  "requestedFor": "2026-12-25",
-  "requestedAt": "2026-12-24T22:44:41.781Z",
-  "slug": "2026-12-test-reduce-salt",
+  "requestedFor": "2026-12-26",
+  "requestedAt": "2026-12-25T21:30:31.986Z",
+  "slug": "2026-12-17-winter-room-temp",
   "slugs": [
-    "2026-12-test-reduce-salt",
-    "2026-12-15-floss-care"
+    "2026-12-17-winter-room-temp",
+    "2026-12-18-breast-screening-basics"
   ],
-  "reason": "Restore missing 07:00 JST publication after completion and delegated review of today's two articles"
+  "reason": "Prewarm reviewed publication before 07:00 JST; publication gate waits until 07:00"
 }

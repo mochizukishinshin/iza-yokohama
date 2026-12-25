@@ -23,7 +23,7 @@ concurrency:
 jobs:
   publish-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -36,14 +36,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Wait until 07:00 JST on scheduled runs
-        if: github.event_name == 'schedule'
+      - name: Wait until 07:00 JST for morning prewarm runs
         shell: bash
         run: |
           export TZ=Asia/Tokyo
           now=$(date +%s)
           target=$(date -d "$(date +%F) 07:00:00" +%s)
-          if (( now < target )); then
+          if (( now < target && target-now <= 2400 )); then
             echo "Waiting $((target-now)) seconds until 07:00 JST"
             sleep "$((target-now))"
           fi

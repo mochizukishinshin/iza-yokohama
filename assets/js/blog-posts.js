@@ -44,6 +44,28 @@ window.BLOG_CATEGORIES = [
 window.BLOG_POSTS = [
   {
     "category": "予防・セルフケア",
+    "date": "2026.12.26",
+    "dateISO": "2026-12-26",
+    "title": "冬の部屋の寒さ、室温を見直すことから",
+    "summary": "冬の室内環境を知り、温度計や暖房、すきま風対策を使う工夫を考えます。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-17-winter-room-temp-cover.webp",
+    "imageAlt": "冬のリビングに置いた温度計（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-17-winter-room-temp.html"
+  },
+  {
+    "category": "予防・セルフケア",
+    "date": "2026.12.26",
+    "dateISO": "2026-12-26",
+    "title": "乳がん検診、対象年齢と受診間隔を確かめよう",
+    "summary": "国の推奨する乳がん検診の年齢・間隔と、症状がある場合の受診の違いを整理します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-18-breast-screening-basics-cover.webp",
+    "imageAlt": "検診の日程を考える女性（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-18-breast-screening-basics.html"
+  },
+  {
+    "category": "予防・セルフケア",
     "date": "2026.12.25",
     "dateISO": "2026-12-25",
     "title": "歯ブラシだけで終わらせない、歯と歯の間のケア",

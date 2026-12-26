@@ -43,6 +43,28 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
   {
+    "category": "メンタルヘルス",
+    "date": "2026.12.27",
+    "dateISO": "2026-12-27",
+    "title": "気持ちが張りつめる日に、セルフケアの選択肢を持つ",
+    "summary": "ストレスに気づいたときの休憩や相談など、暮らしの中で試せる対処を整理します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-19-stress-small-care-cover.webp",
+    "imageAlt": "窓辺で休憩する女性（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-19-stress-small-care.html"
+  },
+  {
+    "category": "予防・セルフケア",
+    "date": "2026.12.27",
+    "dateISO": "2026-12-27",
+    "title": "水分補給を忘れやすい日に、飲むきっかけを決めておく",
+    "summary": "のどの渇きだけに頼らず、生活の中でこまめに飲み物をとる工夫を紹介します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-20-daily-hydration-cover.webp",
+    "imageAlt": "机の上の水と水筒（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-20-daily-hydration.html"
+  },
+  {
     "category": "予防・セルフケア",
     "date": "2026.12.26",
     "dateISO": "2026-12-26",

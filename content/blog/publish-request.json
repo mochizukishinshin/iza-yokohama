@@ -1,10 +1,9 @@
 {
   "requestedFor": "2026-12-30",
-  "requestedAt": "2026-12-30T02:14:41.548Z",
+  "requestedAt": "2026-12-30T02:16:24.328Z",
   "slugs": [
     "2026-12-30-leftovers-food-safety",
     "2026-12-30-winter-handwashing"
   ],
-  "slug": "2026-12-30-leftovers-food-safety",
-  "reason": "User-requested recovery of today's two health articles"
+  "reason": "Redeploy already-published articles; fresh run and unique artifact name after artifact metadata race"
 }

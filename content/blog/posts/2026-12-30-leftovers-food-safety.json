@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-30-leftovers-food-safety",
+  "status": "approved",
+  "title": "年末年始の作り置き、残った料理を安全に保存する工夫",
+  "description": "残った料理を早く冷やす小分け保存や、温め直しの注意点を確認しましょう。",
+  "publishedAt": null,
+  "updatedAt": "2026-12-30",
+  "category": "栄養・食生活",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-30-leftovers-food-safety-cover.webp",
+  "imageAlt": "残った料理を浅い保存容器へ取り分ける女性（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2026-12-30-leftovers-food-safety-cover.webp",
+  "introduction": "年末年始は、家族や友人と食卓を囲む機会が増えます。多めに作った料理を翌日も楽しむためには、保存の仕方にも気を配ることが大切です。",
+  "sections": {
+    "theme": "厚生労働省は、家庭での食中毒予防の一つとして、残った料理を清潔な容器で保存し、早く冷えるように小分けにすることを勧めています。冬でも、暖房の効いた室内で料理を長時間放置しないようにしましょう。",
+    "background": "食中毒の原因となる細菌の中には、食品が適切な温度で管理されないと増殖するものがあります。見た目やにおいだけで安全性を判断できない場合もあるため、保存した時間や温度を意識する必要があります。",
+    "dailyPoints": "残った料理は清潔な器具で浅い保存容器に取り分け、速やかに冷蔵または冷凍しましょう。冷蔵庫を詰め込みすぎないこと、生の肉や魚の汁が調理済みの料理に触れないようにすることも大切です。",
+    "actions": "今日の食事の片付けでは、保存容器をあらかじめ用意してみましょう。保存した日付を記録しておくと、食べ忘れを減らす助けになります。温め直す場合は中心まで十分に加熱し、加熱むらにも注意します。",
+    "cautions": "保存時間が長くなったものや、保存状態に不安があるものは無理に食べないでください。再加熱すればすべての食中毒リスクがなくなるわけではありません。腹痛や下痢、吐き気などが起こった場合は医療機関に相談しましょう。",
+    "summary": "年末年始の食卓を楽しむために、清潔な器具、小分け、速やかな冷蔵・冷凍を意識しましょう。食べ切れない料理を無理に残さないことも、健康を守る選択肢です。"
+  },
+  "sources": [
+    {
+      "title": "厚生労働省「家庭での食中毒予防」",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00008.html",
+      "checkedAt": "2026-12-30"
+    }
+  ],
+  "relatedActivities": [],
+  "relatedPosts": [],
+  "scheduledAt": "2026-12-30T07:00:00+09:00",
+  "editorialNote": "本人の公開指示に基づく代行審査。厚生労働省の出典を確認し、画像と本文を検査。",
+  "evidenceNotes": "公的資料に基づく一般的予防情報。効果の保証はしない。",
+  "aiGeneratedAt": "2026-12-30",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2026-12-30-leftovers-food-safety-daily.webp",
+      "alt": "冷蔵庫に保存容器を入れる様子（AI生成イメージ）",
+      "caption": "冷蔵庫に保存容器を入れる様子（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ],
+  "reviewedBy": "mochizukishinshin",
+  "reviewedAt": "2026-12-30"
+}

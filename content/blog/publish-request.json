@@ -1,10 +1,10 @@
 {
-  "requestedFor": "2026-12-27",
-  "requestedAt": "2026-12-26T21:27:12.878Z",
-  "slug": "2026-12-19-stress-small-care",
+  "requestedFor": "2026-12-30",
+  "requestedAt": "2026-12-30T02:14:41.548Z",
   "slugs": [
-    "2026-12-19-stress-small-care",
-    "2026-12-20-daily-hydration"
+    "2026-12-30-leftovers-food-safety",
+    "2026-12-30-winter-handwashing"
   ],
-  "reason": "06:30 JST prewarm for scheduled 07:00 publication"
+  "slug": "2026-12-30-leftovers-food-safety",
+  "reason": "User-requested recovery of today's two health articles"
 }

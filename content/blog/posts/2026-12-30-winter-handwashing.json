@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-30-winter-handwashing",
+  "status": "approved",
+  "title": "冬の感染対策、手洗いで忘れやすい場所を確認しよう",
+  "description": "手のひらだけでなく、指先・親指・指の間まで丁寧に洗う習慣を紹介します。",
+  "publishedAt": null,
+  "updatedAt": "2026-12-30",
+  "category": "予防・セルフケア",
+  "image": "/iza-yokohama/assets/images/blog/2026-12-30-winter-handwashing-cover.webp",
+  "imageAlt": "帰宅後に石けんで手を洗う女性（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2026-12-30-winter-handwashing-cover.webp",
+  "introduction": "外出から戻ったときに手を洗っていても、忙しいと手のひらをさっと流すだけになっていないでしょうか。冬の感染対策として、いつもの手洗いを見直してみましょう。",
+  "sections": {
+    "theme": "厚生労働省は、冬の感染対策の基本として手洗い、咳エチケット、換気を挙げています。手洗いは、日常生活で取り入れやすい対策の一つです。",
+    "background": "手は、ドアノブや手すりなどさまざまな場所に触れます。その手で顔に触れたり、食事をしたりする機会もあります。感染経路は病原体によって異なるため、手洗いに加えて状況に応じた対策を組み合わせることが大切です。",
+    "dailyPoints": "水で手をぬらし、石けんを泡立てて手のひらと甲を洗います。指先や爪の周り、指の間、親指の周り、手首にも意識を向けましょう。洗い終えたら流水で泡を流し、清潔なタオルなどで乾かします。",
+    "actions": "今日から、帰宅時や食事前、トイレの後を手洗いのきっかけにしてみましょう。洗面所に石けんと清潔なタオルを用意し、家族も使いやすい環境を整えると習慣にしやすくなります。",
+    "cautions": "手洗いだけで感染を完全に防げるわけではありません。咳が出るときの配慮や換気なども組み合わせましょう。手荒れが気になる場合は刺激を避けて保湿し、症状が続く場合は医療機関に相談してください。",
+    "summary": "冬の感染対策は、特別なことより日常の小さな行動から始められます。手洗いのたびに、指先や親指などの洗い残しを意識してみましょう。"
+  },
+  "sources": [
+    {
+      "title": "厚生労働省「冬の感染対策」",
+      "url": "https://www.mhlw.go.jp/content/10900000/001601282.pdf",
+      "checkedAt": "2026-12-30"
+    }
+  ],
+  "relatedActivities": [],
+  "relatedPosts": [],
+  "scheduledAt": "2026-12-30T07:00:00+09:00",
+  "editorialNote": "本人の公開指示に基づく代行審査。厚生労働省の出典を確認し、画像と本文を検査。",
+  "evidenceNotes": "公的資料に基づく一般的予防情報。効果の保証はしない。",
+  "aiGeneratedAt": "2026-12-30",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2026-12-30-winter-handwashing-daily.webp",
+      "alt": "親指の周りも石けんで洗う手元（AI生成イメージ）",
+      "caption": "親指の周りも石けんで洗う手元（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ],
+  "reviewedBy": "mochizukishinshin",
+  "reviewedAt": "2026-12-30"
+}

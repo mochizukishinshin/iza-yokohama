@@ -43,6 +43,28 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
   {
+    "category": "栄養・食生活",
+    "date": "2026.12.30",
+    "dateISO": "2026-12-30",
+    "title": "年末年始の作り置き、残った料理を安全に保存する工夫",
+    "summary": "残った料理を早く冷やす小分け保存や、温め直しの注意点を確認しましょう。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-30-leftovers-food-safety-cover.webp",
+    "imageAlt": "残った料理を浅い保存容器へ取り分ける女性（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-30-leftovers-food-safety.html"
+  },
+  {
+    "category": "予防・セルフケア",
+    "date": "2026.12.30",
+    "dateISO": "2026-12-30",
+    "title": "冬の感染対策、手洗いで忘れやすい場所を確認しよう",
+    "summary": "手のひらだけでなく、指先・親指・指の間まで丁寧に洗う習慣を紹介します。",
+    "image": "/iza-yokohama/assets/images/blog/2026-12-30-winter-handwashing-cover.webp",
+    "imageAlt": "帰宅後に石けんで手を洗う女性（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2026-12-30-winter-handwashing.html"
+  },
+  {
     "category": "メンタルヘルス",
     "date": "2026.12.27",
     "dateISO": "2026-12-27",

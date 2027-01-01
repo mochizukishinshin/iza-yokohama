@@ -43,6 +43,28 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
   {
+    "category": "予防・セルフケア",
+    "date": "2027.01.02",
+    "dateISO": "2027-01-02",
+    "title": "新年から始める家庭血圧の記録、測り方をそろえよう",
+    "summary": "自宅での血圧測定を習慣にし、記録を医療機関で役立てるための工夫です。",
+    "image": "/iza-yokohama/assets/images/blog/2027-01-02-home-blood-pressure-cover.webp",
+    "imageAlt": "自宅で家庭血圧を測定する女性（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2027-01-02-home-blood-pressure.html"
+  },
+  {
+    "category": "予防・セルフケア",
+    "date": "2027.01.02",
+    "dateISO": "2027-01-02",
+    "title": "冬の肌の乾燥、保湿を続ける工夫",
+    "summary": "冬の乾燥と肌への刺激を考え、毎日の保湿を無理なく続ける方法を紹介します。",
+    "image": "/iza-yokohama/assets/images/blog/2027-01-02-winter-dry-skin-cover.webp",
+    "imageAlt": "前腕に保湿クリームを塗る女性（AI生成イメージ）",
+    "imageStatus": "ready",
+    "href": "/iza-yokohama/blog/2027-01-02-winter-dry-skin.html"
+  },
+  {
     "category": "栄養・食生活",
     "date": "2026.12.30",
     "dateISO": "2026-12-30",

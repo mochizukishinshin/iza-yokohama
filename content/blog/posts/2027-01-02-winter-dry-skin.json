@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-02-winter-dry-skin",
+  "status": "approved",
+  "title": "冬の肌の乾燥、保湿を続ける工夫",
+  "description": "冬の乾燥と肌への刺激を考え、毎日の保湿を無理なく続ける方法を紹介します。",
+  "publishedAt": null,
+  "updatedAt": "2027-01-02",
+  "category": "予防・セルフケア",
+  "image": "/iza-yokohama/assets/images/blog/2027-01-02-winter-dry-skin-cover.webp",
+  "imageAlt": "前腕に保湿クリームを塗る女性（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2027-01-02-winter-dry-skin-cover.webp",
+  "introduction": "冬になると、手やすねがかさついたり、肌がつっぱったりすることがあります。肌の乾燥をただ我慢するのではなく、日常のケアを見直してみましょう。",
+  "sections": {
+    "theme": "日本皮膚科学会の皮脂欠乏症診療の手引きでは、皮膚の乾燥には環境や加齢、病気などさまざまな背景があるとしています。冬の乾燥した空気や暖房による低湿度も関連する要因です。",
+    "background": "皮膚の表面には水分を保つ働きがあります。強い洗浄やこすり洗いなどで負担がかかる場合もあり、乾燥が続くとかゆみを伴うことがあります。乾燥の原因は一人ひとり異なります。",
+    "dailyPoints": "入浴や手洗いの後は、タオルで強くこすらず水分を拭き、肌に合う保湿剤を使いましょう。熱過ぎるお湯や強い摩擦は避け、洗う場所や肌の状態に応じて洗浄方法を工夫しましょう。",
+    "actions": "保湿剤を洗面所などに置き、使うタイミングを決めておくと忘れにくくなります。肌に合わない製品は無理に使い続けず、薬剤師や医師に相談しましょう。",
+    "cautions": "乾燥だけとは限らないため、強いかゆみ、赤み、ひび割れ、繰り返す湿疹がある場合は皮膚科へ相談してください。処方された外用薬の使い方を自己判断で変えないようにしましょう。",
+    "summary": "冬の肌は、保湿と刺激を減らす日常の工夫から見直せます。症状が続くときは専門家の力を借り、無理のないケアを選びましょう。"
+  },
+  "sources": [
+    {
+      "title": "日本皮膚科学会「皮脂欠乏症診療の手引き 2021」",
+      "url": "https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/131_2255.pdf",
+      "checkedAt": "2027-01-02"
+    }
+  ],
+  "relatedActivities": [],
+  "relatedPosts": [],
+  "scheduledAt": "2027-01-02T07:00:00+09:00",
+  "editorialNote": "本人の公開指示・継続委任に基づく代行審査。公的情報と画像を確認。",
+  "evidenceNotes": "公的機関・専門学会の資料に基づく一般的な生活上の情報。効果の保証なし。",
+  "aiGeneratedAt": "2027-01-02",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2027-01-02-winter-dry-skin-daily.webp",
+      "alt": "保湿剤とタオルを洗面所に用意する様子（AI生成イメージ）",
+      "caption": "保湿剤とタオルを洗面所に用意する様子（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ],
+  "reviewedBy": "mochizukishinshin",
+  "reviewedAt": "2027-01-02"
+}

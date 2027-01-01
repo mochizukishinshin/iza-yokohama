@@ -1,9 +1,10 @@
 {
-  "requestedFor": "2026-12-30",
-  "requestedAt": "2026-12-30T02:16:24.328Z",
+  "requestedFor": "2027-01-02",
+  "requestedAt": "2027-01-01T23:35:53.944Z",
+  "slug": "2027-01-02-home-blood-pressure",
   "slugs": [
-    "2026-12-30-leftovers-food-safety",
-    "2026-12-30-winter-handwashing"
+    "2027-01-02-home-blood-pressure",
+    "2027-01-02-winter-dry-skin"
   ],
-  "reason": "Redeploy already-published articles; fresh run and unique artifact name after artifact metadata race"
+  "reason": "User-requested recovery of today's two reviewed articles"
 }

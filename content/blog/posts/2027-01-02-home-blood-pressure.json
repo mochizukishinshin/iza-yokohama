@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-02-home-blood-pressure",
+  "status": "approved",
+  "title": "新年から始める家庭血圧の記録、測り方をそろえよう",
+  "description": "自宅での血圧測定を習慣にし、記録を医療機関で役立てるための工夫です。",
+  "publishedAt": null,
+  "updatedAt": "2027-01-02",
+  "category": "予防・セルフケア",
+  "image": "/iza-yokohama/assets/images/blog/2027-01-02-home-blood-pressure-cover.webp",
+  "imageAlt": "自宅で家庭血圧を測定する女性（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2027-01-02-home-blood-pressure-cover.webp",
+  "introduction": "新しい年の始まりに、日々の健康状態を知る習慣を一つ作ってみませんか。家庭血圧は、その日の数値だけではなく継続した記録として役立ちます。",
+  "sections": {
+    "theme": "厚生労働省の健康づくり情報では、家庭で測った血圧も高血圧の診療を考えるうえで大切な情報としています。測定する条件をそろえると、日々の変化を振り返りやすくなります。",
+    "background": "血圧は体を動かした直後や緊張しているときなど、さまざまな状況で変化します。いつもと違う数値が一度出ただけで病気を判断するのではなく、測定条件と継続した変化を医療者と確認することが大切です。",
+    "dailyPoints": "朝は起床後１時間以内、夜は就寝前を目安に、椅子に座って１～２分安静にしてから測りましょう。血圧計の説明書に沿い、腕を支えて測定します。主治医から測り方の指示がある場合はそちらを優先してください。",
+    "actions": "測定した日付、朝・夜の区別、血圧値をノートなどに記録しましょう。血圧計とノートを使いやすい場所に置き、受診時に記録を持参できるようにしておくと便利です。",
+    "cautions": "測定値を理由に、処方薬を自分の判断で増減・中止しないでください。高い値が続く場合は医療機関へ相談しましょう。突然の強い胸痛、息苦しさ、片側の麻痺などがあれば、数値の測定に時間をかけず救急要請を検討してください。",
+    "summary": "家庭血圧は、特別な日だけではなく普段の状態を知るためのものです。無理なく測れる時間帯を決め、記録を健康相談に活用しましょう。"
+  },
+  "sources": [
+    {
+      "title": "厚生労働省 スマート・ライフ・プロジェクト「血圧」",
+      "url": "https://kennet.mhlw.go.jp/slp/event/disease/pressure/index.html",
+      "checkedAt": "2027-01-02"
+    }
+  ],
+  "relatedActivities": [],
+  "relatedPosts": [],
+  "scheduledAt": "2027-01-02T07:00:00+09:00",
+  "editorialNote": "本人の公開指示・継続委任に基づく代行審査。公的情報と画像を確認。",
+  "evidenceNotes": "公的機関・専門学会の資料に基づく一般的な生活上の情報。効果の保証なし。",
+  "aiGeneratedAt": "2027-01-02",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2027-01-02-home-blood-pressure-daily.webp",
+      "alt": "測定結果をノートに記録する手元（AI生成イメージ）",
+      "caption": "測定結果をノートに記録する手元（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ],
+  "reviewedBy": "mochizukishinshin",
+  "reviewedAt": "2027-01-02"
+}

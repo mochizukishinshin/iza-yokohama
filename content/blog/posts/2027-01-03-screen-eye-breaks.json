@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-03-screen-eye-breaks",
+  "status": "approved",
+  "title": "画面を見続ける時間に、目を休める小さな区切りを",
+  "description": "パソコンやスマートフォンを使う生活で、作業環境と休止時間を見直しましょう。",
+  "publishedAt": null,
+  "updatedAt": "2027-01-02",
+  "category": "日常的な身体の悩み",
+  "image": "/iza-yokohama/assets/images/blog/2027-01-03-screen-eye-breaks-cover.webp",
+  "imageAlt": "パソコンから視線を外し遠くを見る女性（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2027-01-03-screen-eye-breaks-cover.webp",
+  "introduction": "パソコンやスマートフォンを使っていると、気づけば長い時間画面を見ていることがあります。画面に向かう環境と時間の区切り方を考えてみましょう。",
+  "sections": {
+    "theme": "厚生労働省の情報機器作業に関するガイドラインでは、画面を見続けたり一定の姿勢を保ったりすることによる疲労に配慮し、連続作業を区切ることを重視しています。元は職場向けですが、家庭でも考え方を参考にできます。",
+    "background": "画面への集中が長いと、目や首などに疲労を感じることがあります。疲れ方は画面の状態、作業内容、視力や体調などにも左右されます。目の症状がすべて画面のせいとは限りません。",
+    "dailyPoints": "区切りのよいところで画面から目を離し、遠くの景色を眺めたり、目を閉じたりしてみましょう。画面への映り込みや強い光が気になるときは、照明やブラインド、画面の角度を調整してみてください。",
+    "actions": "作業を始める前に、次に画面から離れるタイミングを決めてみましょう。途中で短い休止を挟みながら、長時間連続して作業することを避け、仕事内容に応じた工夫をします。",
+    "cautions": "目の痛みや見えにくさ、充血などが続く場合は眼科で相談してください。突然視力が低下したり視野が欠けたりした場合は、早急に医療機関へ相談しましょう。",
+    "summary": "画面を使う生活を無理にやめるのではなく、作業の合間に目を休める区切りを作りましょう。自分の環境で続けやすい方法を選ぶことが大切です。"
+  },
+  "sources": [
+    {
+      "title": "厚生労働省「情報機器作業における労働衛生管理のためのガイドライン」",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc4418&dataType=1",
+      "checkedAt": "2027-01-02"
+    }
+  ],
+  "relatedActivities": [],
+  "relatedPosts": [],
+  "scheduledAt": "2027-01-03T07:00:00+09:00",
+  "editorialNote": "本人の公開指示・継続委任に基づく代行審査。公的情報と画像を確認。",
+  "evidenceNotes": "公的機関・専門学会の資料に基づく一般的な生活上の情報。効果の保証なし。",
+  "aiGeneratedAt": "2027-01-02",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2027-01-03-screen-eye-breaks-daily.webp",
+      "alt": "画面の映り込みを減らすためブラインドを調節する女性（AI生成イメージ）",
+      "caption": "画面の映り込みを減らすためブラインドを調節する女性（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ],
+  "reviewedBy": "mochizukishinshin",
+  "reviewedAt": "2027-01-02"
+}

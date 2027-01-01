@@ -1,0 +1,50 @@
+{
+  "slug": "2027-01-03-disaster-medicine-check",
+  "status": "approved",
+  "title": "もしものときに慌てないために、お薬手帳と常用薬を確認",
+  "description": "災害時に必要な薬の情報と持ち出し品を今のうちに確認しましょう。",
+  "publishedAt": null,
+  "updatedAt": "2027-01-02",
+  "category": "地域の健康",
+  "image": "/iza-yokohama/assets/images/blog/2027-01-03-disaster-medicine-check-cover.webp",
+  "imageAlt": "非常持ち出しバッグと薬の情報を整理する女性（AI生成イメージ）",
+  "imageStatus": "ready",
+  "imageFilename": "2027-01-03-disaster-medicine-check-cover.webp",
+  "introduction": "防災用品に水や食料を入れていても、いつも使っている薬や薬の情報は確認できているでしょうか。年始の点検に加えたい健康の備えです。",
+  "sections": {
+    "theme": "横浜市は非常持出品に常用薬を挙げ、港南区の避難グッズ案内ではお薬手帳も紹介しています。普段の治療に関する情報を、災害時にも伝えられるよう備えておくことが大切です。",
+    "background": "災害時には普段の医療機関や薬局を利用できない場合があります。薬の名前や使い方を記録しておくことで、別の医療機関や薬局で相談するときの情報として活用できます。",
+    "dailyPoints": "お薬手帳の内容が最新か確認して、常用薬や薬の説明書を取り出しやすい場所にまとめましょう。電子版を使っている方も、充電ができない場合に備えて必要な情報の紙の控えを検討してください。",
+    "actions": "今日の防災点検では、ご家族ごとの薬の情報と保管場所を確認してみましょう。薬の必要量や保管温度については、かかりつけの医師や薬剤師に相談し、使用期限にも注意してください。",
+    "cautions": "薬を多めに準備する場合は、処方や薬の種類に応じて専門家と相談してください。災害時に薬が足りなくなっても、自己判断で量を変えたり家族の薬を使ったりせず、医療者に相談しましょう。",
+    "summary": "防災の備えには、いつもの健康管理も含まれます。お薬手帳、薬の情報、持ち出し品を定期的に見直しておきましょう。"
+  },
+  "sources": [
+    {
+      "title": "横浜市「備蓄について」",
+      "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/bousai-saigai/moshimo/wagaya/jishin/bichikuhin/bitiku.html",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "title": "横浜市港南区「災害時のための避難グッズ」",
+      "url": "https://www.city.yokohama.lg.jp/konan/bosai_bohan/saigai/mochidashi_bichiku.html",
+      "checkedAt": "2027-01-02"
+    }
+  ],
+  "relatedActivities": [],
+  "relatedPosts": [],
+  "scheduledAt": "2027-01-03T07:00:00+09:00",
+  "editorialNote": "本人の公開指示・継続委任に基づく代行審査。公的情報と画像を確認。",
+  "evidenceNotes": "公的機関・専門学会の資料に基づく一般的な生活上の情報。効果の保証なし。",
+  "aiGeneratedAt": "2027-01-02",
+  "images": [
+    {
+      "src": "/iza-yokohama/assets/images/blog/2027-01-03-disaster-medicine-check-daily.webp",
+      "alt": "薬の情報と小冊子をまとめる様子（AI生成イメージ）",
+      "caption": "薬の情報と小冊子をまとめる様子（イメージ画像）",
+      "afterSection": "dailyPoints"
+    }
+  ],
+  "reviewedBy": "mochizukishinshin",
+  "reviewedAt": "2027-01-02"
+}

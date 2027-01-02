@@ -1,10 +1,10 @@
 {
-  "requestedFor": "2027-01-02",
-  "requestedAt": "2027-01-01T23:35:53.944Z",
-  "slug": "2027-01-02-home-blood-pressure",
+  "requestedFor": "2027-01-03",
+  "requestedAt": "2027-01-02T21:30:05.616Z",
+  "slug": "2027-01-03-disaster-medicine-check",
   "slugs": [
-    "2027-01-02-home-blood-pressure",
-    "2027-01-02-winter-dry-skin"
+    "2027-01-03-disaster-medicine-check",
+    "2027-01-03-screen-eye-breaks"
   ],
-  "reason": "User-requested recovery of today's two reviewed articles"
+  "reason": "06:30 JST prewarm for scheduled 07:00 publication"
 }
